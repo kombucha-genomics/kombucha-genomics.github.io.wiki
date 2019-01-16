@@ -7,4 +7,4 @@ Here you can find out all about the citizen science project studying Kombucha. W
 
 Find out more!
 
-test
+Here at the Kombucha Genomics Project, we are working to better understand the organisms that comprise the microbiomes of several types of kombucha, from home-grown cultures to store-bought bottles from commercial brands. 
